@@ -1,13 +1,12 @@
 <h1 align="center">Hi 👋, I'm Tashadur Rahman</h1>
-<h3 align="center">Software Engineer & Game Developer specializing in 3D Environments & Rapid Prototyping</h3>
+<h3 align="center">Software Engineer focussed on solving meaningful problems & a Game Dev on the side</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=tashad19&label=Visitors&color=4b2494&style=flat" alt="tashad19" /> </p>
 
-- 🔭 I’m currently working as a **3D Developer Intern @ Evobi Automations** and building **Plode**.
-- 🌱 I’m currently mastering **Advanced C# for Unity** and exploring **NextJS** for full-stack applications.
-- 💬 Ask me about **Unity (C#), Roblox Studio (Lua), Game Mechanics, and the MERN Stack**.
+- 🔭 I’m currently working as a **Software Engineer @ Elanco** and building **clinical data platforms**.
+- 🌱 I’m currently mastering **NextJS** and exploring **Agentic AI** for full-stack applications.
+- 💬 Ask me about **anything related to Full-Stack Engineering or Game Dev**.
 - 📫 How to reach me: **tashadurrahman1924@gmail.com**
-- 📄 View my Game Dev & Software Engineering experiences [here](https://drive.google.com/file/d/1bMmIzdx0ElsbNDmH2QUlUcz2nnUcIuT6/view?usp=sharing).
 - ⚡ Fun fact: **I've published a multiplayer Roblox game that reached 200+ players.** [Check it out!](https://www.roblox.com/games/1822421556/Infinity-War-Obby).
 
 <h3 align="left">Connect with me:</h3>
